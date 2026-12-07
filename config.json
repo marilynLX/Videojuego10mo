@@ -1,0 +1,33 @@
+{
+  "vol_musica": 0.5,
+  "vol_sfx": 0.7,
+  "res_i": 0,
+  "pantalla_completa": false,
+  "dificultad": "facil",
+  "controles": {
+    "izquierda": [
+      "left",
+      "a"
+    ],
+    "derecha": [
+      "right",
+      "d"
+    ],
+    "saltar": [
+      "space",
+      "up",
+      "w"
+    ],
+    "atacar": [
+      "j",
+      "x"
+    ],
+    "interactuar": [
+      "e"
+    ],
+    "pausa": [
+      "escape",
+      "p"
+    ]
+  }
+}

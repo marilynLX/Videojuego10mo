@@ -1,0 +1,4 @@
+pygame>=2.5
+pytmx>=3.32
+# numpy solo hace falta para regenerar sonidos con tools/generar_sonidos.py
+numpy

@@ -1,0 +1,14 @@
+Índices útiles de assets/images/tiles/tilemap_packed.png (20 columnas x 9 filas, tiles de 18 px).
+En Tiled el "ID" de un tile es este índice; en el .tmx el gid = índice + 1.
+
+Suelo con pasto ..... 20 (solo)  21 (izq)  22 (medio)  23 (der)
+Plataforma pasto .... 0 (solo)   1 (izq)   2 (medio)   3 (der)
+Suelo arena ......... 60 / 61 / 62 / 63        Plataforma arena ... 40 / 41 / 42 / 43
+Suelo nieve ......... 100 / 101 / 102 / 103    Plataforma nieve ... 80 / 81 / 82 / 83
+Tierra .............. 120 (solo) 121 (izq) 122 (medio) 123 (der)
+Puerta .............. 130 (arriba) + 150 (abajo)
+Pinchos ............. 68
+Corazón ............. 44 (lleno) 45 (medio) 46 (vacío)
+Llave ............... 27      Gema ... 67      Moneda ... 151
+Decoración .......... 124/125 brotes, 126 pino, 127 cactus, 128 hongo, 145 muñeco de nieve,
+                      84-88 carteles

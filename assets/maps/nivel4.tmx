@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="100" height="10" tilewidth="18" tileheight="18" infinite="0" nextlayerid="12" nextobjectid="67">
+ <properties>
+  <property name="meta" value="llave"/>
+  <property name="musica" value="cumbre.wav"/>
+  <property name="nombre" value="Cumbre"/>
+  <property name="tema" value="cumbre"/>
+  <property name="persecucion" value="niebla"/>
+  <property name="pers_vel" type="float" value="2.6"/>
+  <property name="pers_retraso" type="float" value="5"/>
+  <property name="pers_inicio" type="int" value="-3"/>
+ </properties>
+ <tileset firstgid="1" source="tileset-tiles.tsx"/>
+ <layer id="1" name="decoracion" width="100" height="10">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,131,0,0,
+0,0,0,0,127,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,127,0,0,0,0,0,0,0,69,69,146,0,0,0,0,0,0,0,0,0,127,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,146,0,0,0,69,69,0,0,127,0,0,0,0,0,0,0,146,0,0,0,0,0,0,0,0,69,69,0,0,0,0,0,0,0,0,0,0,151,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="2" name="suelo" width="100" height="10">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,82,83,83,84,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,82,84,0,0,0,0,0,0,0,0,0,0,0,0,0,0,82,83,84,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,82,83,84,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,82,83,84,0,0,0,0,0,0,0,0,0,0,0,82,83,84,0,0,0,0,0,0,0,0,0,0,0,0,0,82,83,84,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,82,83,84,0,0,0,0,0,82,84,0,0,0,0,0,0,0,0,0,0,82,83,83,84,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+103,103,103,103,103,103,103,103,103,103,103,103,103,103,103,103,103,104,0,0,0,102,103,103,103,103,103,103,103,103,103,103,103,103,104,0,0,0,102,103,103,103,103,103,103,103,103,103,103,103,103,104,0,0,0,0,0,0,102,103,103,103,103,103,103,103,103,103,103,104,0,0,0,102,103,103,103,103,103,103,103,103,103,103,103,103,103,104,0,0,0,0,0,0,102,103,103,103,103,103,
+123,123,123,123,123,123,123,123,123,123,123,123,123,123,123,123,123,124,0,0,0,122,123,123,123,123,123,123,123,123,123,123,123,123,124,0,0,0,122,123,123,123,123,123,123,123,123,123,123,123,123,124,0,0,0,0,0,0,122,123,123,123,123,123,123,123,123,123,123,124,0,0,0,122,123,123,123,123,123,123,123,123,123,123,123,123,123,124,0,0,0,0,0,0,122,123,123,123,123,123
+</data>
+ </layer>
+ <objectgroup id="3" name="colisiones">
+  <object id="1" x="0" y="144" width="324" height="36"/>
+  <object id="2" x="378" y="144" width="252" height="36"/>
+  <object id="3" x="684" y="144" width="252" height="36"/>
+  <object id="4" x="1044" y="144" width="216" height="36"/>
+  <object id="5" x="1314" y="144" width="270" height="36"/>
+  <object id="6" x="1692" y="144" width="108" height="36"/>
+  <object id="7" x="180" y="90" width="54" height="18"/>
+  <object id="8" x="432" y="90" width="54" height="18"/>
+  <object id="9" x="504" y="72" width="36" height="18"/>
+  <object id="10" x="720" y="90" width="54" height="18"/>
+  <object id="11" x="792" y="72" width="54" height="18"/>
+  <object id="12" x="1044" y="90" width="54" height="18"/>
+  <object id="13" x="1116" y="72" width="54" height="18"/>
+  <object id="14" x="1188" y="90" width="36" height="18"/>
+  <object id="15" x="1404" y="90" width="72" height="18"/>
+  <object id="16" x="306" y="36" width="72" height="18"/>
+  <object id="17" x="-18" y="0" width="18" height="180"/>
+  <object id="18" x="1800" y="0" width="18" height="180"/>
+ </objectgroup>
+ <objectgroup id="4" name="spawn_jugador">
+  <object id="19" x="45" y="144"><point/></object>
+ </objectgroup>
+ <objectgroup id="5" name="meta">
+  <object id="20" name="puerta" x="1746" y="108" width="18" height="36"/>
+ </objectgroup>
+ <objectgroup id="6" name="enemigos">
+  <object id="21" name="oso" x="153" y="144">
+ <properties>
+  <property name="tipo" value="oso"/>
+  <property name="distancia" type="int" value="7"/>
+ </properties>
+ <point/></object>
+  <object id="22" name="arana" x="405" y="144">
+ <properties>
+  <property name="tipo" value="arana"/>
+  <property name="distancia" type="int" value="6"/>
+  <property name="color" type="int" value="2"/>
+ </properties>
+ <point/></object>
+  <object id="23" name="fantasma" x="9" y="144">
+ <properties>
+  <property name="tipo" value="fantasma"/>
+  <property name="patrulla" value="waypoints"/>
+  <property name="ruta" value="ruta1"/>
+  <property name="color" type="int" value="2"/>
+ </properties>
+ <point/></object>
+  <object id="24" name="oso" x="729" y="144">
+ <properties>
+  <property name="tipo" value="oso"/>
+  <property name="distancia" type="int" value="8"/>
+  <property name="color" type="int" value="1"/>
+ </properties>
+ <point/></object>
+  <object id="25" name="fantasma" x="9" y="144">
+ <properties>
+  <property name="tipo" value="fantasma"/>
+  <property name="patrulla" value="waypoints"/>
+  <property name="ruta" value="ruta2"/>
+  <property name="color" type="int" value="3"/>
+ </properties>
+ <point/></object>
+  <object id="26" name="hongo" x="1071" y="144">
+ <properties>
+  <property name="tipo" value="hongo"/>
+  <property name="distancia" type="int" value="4"/>
+  <property name="color" type="int" value="3"/>
+ </properties>
+ <point/></object>
+  <object id="27" name="oso" x="1359" y="144">
+ <properties>
+  <property name="tipo" value="oso"/>
+  <property name="distancia" type="int" value="8"/>
+  <property name="color" type="int" value="2"/>
+ </properties>
+ <point/></object>
+  <object id="28" name="arana" x="1701" y="144">
+ <properties>
+  <property name="tipo" value="arana"/>
+  <property name="distancia" type="int" value="2"/>
+  <property name="color" type="int" value="4"/>
+ </properties>
+ <point/></object>
+ </objectgroup>
+ <objectgroup id="7" name="waypoints">
+  <object id="29" name="ruta1_1" x="441" y="63">
+ <properties>
+  <property name="ruta" value="ruta1"/>
+  <property name="orden" type="int" value="1"/>
+ </properties>
+ <point/></object>
+  <object id="30" name="ruta1_2" x="567" y="63">
+ <properties>
+  <property name="ruta" value="ruta1"/>
+  <property name="orden" type="int" value="2"/>
+ </properties>
+ <point/></object>
+  <object id="31" name="ruta1_3" x="567" y="117">
+ <properties>
+  <property name="ruta" value="ruta1"/>
+  <property name="orden" type="int" value="3"/>
+ </properties>
+ <point/></object>
+  <object id="32" name="ruta1_4" x="441" y="117">
+ <properties>
+  <property name="ruta" value="ruta1"/>
+  <property name="orden" type="int" value="4"/>
+ </properties>
+ <point/></object>
+  <object id="33" name="ruta2_1" x="801" y="63">
+ <properties>
+  <property name="ruta" value="ruta2"/>
+  <property name="orden" type="int" value="1"/>
+ </properties>
+ <point/></object>
+  <object id="34" name="ruta2_2" x="909" y="63">
+ <properties>
+  <property name="ruta" value="ruta2"/>
+  <property name="orden" type="int" value="2"/>
+ </properties>
+ <point/></object>
+  <object id="35" name="ruta2_3" x="909" y="117">
+ <properties>
+  <property name="ruta" value="ruta2"/>
+  <property name="orden" type="int" value="3"/>
+ </properties>
+ <point/></object>
+  <object id="36" name="ruta2_4" x="801" y="117">
+ <properties>
+  <property name="ruta" value="ruta2"/>
+  <property name="orden" type="int" value="4"/>
+ </properties>
+ <point/></object>
+ </objectgroup>
+ <objectgroup id="8" name="items">
+  <object id="37" name="moneda" x="207" y="81">
+ <properties>
+  <property name="tipo" value="moneda"/>
+ </properties>
+ <point/></object>
+  <object id="38" name="moneda" x="225" y="81">
+ <properties>
+  <property name="tipo" value="moneda"/>
+ </properties>
+ <point/></object>
+  <object id="39" name="corazon" x="333" y="27">
+ <properties>
+  <property name="tipo" value="corazon"/>
+ </properties>
+ <point/></object>
+  <object id="40" name="moneda" x="351" y="27">
+ <properties>
+  <property name="tipo" value="moneda"/>
+ </properties>
+ <point/></object>
+  <object id="41" name="moneda" x="369" y="27">
+ <properties>
+  <property name="tipo" value="moneda"/>
+ </properties>
+ <point/></object>
+  <object id="42" name="gema" x="531" y="63">
+ <properties>
+  <property name="tipo" value="gema"/>
+ </properties>
+ <point/></object>
+  <object id="43" name="corazon" x="585" y="135">
+ <properties>
+  <property name="tipo" value="corazon"/>
+ </properties>
+ <point/></object>
+  <object id="44" name="llave" x="819" y="63">
+ <properties>
+  <property name="tipo" value="llave"/>
+ </properties>
+ <point/></object>
+  <object id="45" name="moneda" x="963" y="117">
+ <properties>
+  <property name="tipo" value="moneda"/>
+ </properties>
+ <point/></object>
+  <object id="46" name="moneda" x="981" y="117">
+ <properties>
+  <property name="tipo" value="moneda"/>
+ </properties>
+ <point/></object>
+  <object id="47" name="moneda" x="1143" y="63">
+ <properties>
+  <property name="tipo" value="moneda"/>
+ </properties>
+ <point/></object>
+  <object id="48" name="moneda" x="1161" y="63">
+ <properties>
+  <property name="tipo" value="moneda"/>
+ </properties>
+ <point/></object>
+  <object id="49" name="corazon" x="1233" y="135">
+ <properties>
+  <property name="tipo" value="corazon"/>
+ </properties>
+ <point/></object>
+  <object id="50" name="moneda" x="1431" y="81">
+ <properties>
+  <property name="tipo" value="moneda"/>
+ </properties>
+ <point/></object>
+  <object id="51" name="moneda" x="1449" y="81">
+ <properties>
+  <property name="tipo" value="moneda"/>
+ </properties>
+ <point/></object>
+  <object id="52" name="moneda" x="1611" y="117">
+ <properties>
+  <property name="tipo" value="moneda"/>
+ </properties>
+ <point/></object>
+  <object id="53" name="moneda" x="1629" y="117">
+ <properties>
+  <property name="tipo" value="moneda"/>
+ </properties>
+ <point/></object>
+ </objectgroup>
+ <objectgroup id="9" name="peligros">
+  <object id="54" x="542" y="135" width="32" height="9"/>
+  <object id="55" x="1154" y="135" width="32" height="9"/>
+  <object id="56" x="1532" y="135" width="32" height="9"/>
+ </objectgroup>
+ <objectgroup id="10" name="mecanismos">
+  <object id="57" name="cartel" x="45" y="144">
+ <properties>
+  <property name="tipo" value="cartel"/>
+  <property name="texto" value="Una ventisca de niebla te persigue|Los osos golpean fuerte: ¡esquívalos!"/>
+ </properties>
+ <point/></object>
+  <object id="58" name="cartel" x="243" y="144">
+ <properties>
+  <property name="tipo" value="cartel"/>
+  <property name="texto" value="Resorte: ¡salta hasta la plataforma alta!"/>
+ </properties>
+ <point/></object>
+  <object id="59" name="resorte" x="297" y="144">
+ <properties>
+  <property name="tipo" value="resorte"/>
+ </properties>
+ <point/></object>
+  <object id="60" name="palanca" x="495" y="144">
+ <properties>
+  <property name="tipo" value="palanca"/>
+  <property name="objetivo" value="g1"/>
+ </properties>
+ <point/></object>
+  <object id="61" name="compuerta" x="594" y="54" width="18" height="90">
+ <properties>
+  <property name="tipo" value="compuerta"/>
+  <property name="clave" value="g1"/>
+  <property name="abierta" type="bool" value="false"/>
+ </properties>
+ </object>
+  <object id="62" name="checkpoint" x="909" y="144">
+ <properties>
+  <property name="tipo" value="checkpoint"/>
+ </properties>
+ <point/></object>
+  <object id="63" name="cartel" x="891" y="144">
+ <properties>
+  <property name="tipo" value="cartel"/>
+  <property name="texto" value="Cruza los abismos con las plataformas móviles"/>
+ </properties>
+ <point/></object>
+  <object id="64" name="plataforma" x="936" y="144" width="54" height="18">
+ <properties>
+  <property name="tipo" value="plataforma"/>
+  <property name="eje" value="h"/>
+  <property name="distancia" type="int" value="3"/>
+  <property name="velocidad" type="int" value="90"/>
+ </properties>
+ </object>
+  <object id="65" name="checkpoint" x="1341" y="144">
+ <properties>
+  <property name="tipo" value="checkpoint"/>
+ </properties>
+ <point/></object>
+  <object id="66" name="plataforma" x="1584" y="144" width="54" height="18">
+ <properties>
+  <property name="tipo" value="plataforma"/>
+  <property name="eje" value="h"/>
+  <property name="distancia" type="int" value="3"/>
+  <property name="velocidad" type="int" value="90"/>
+ </properties>
+ </object>
+ </objectgroup>
+</map>
