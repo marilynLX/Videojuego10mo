@@ -168,7 +168,7 @@ NIVELES = {
                ("corazon", 68, 7), ("moneda", 79, 4), ("moneda", 80, 4), ("moneda", 89, 6), ("moneda", 90, 6)],
     ),
     "nivel5.tmx": dict(
-        nombre="Templo", ancho=70, tema="arena", escenario="templo", musica="epic_cinema_trailer.mp3",
+        nombre="Templo", ancho=70, tema="arena", escenario="templo", musica="nivel_5_final.wav",
         meta="libre",
         persecucion=dict(tipo="lava", vel=2.8, retraso=4, inicio=-3),
         fosos=[(20, 22), (34, 39)],

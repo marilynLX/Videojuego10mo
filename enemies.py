@@ -191,6 +191,7 @@ class Enemigo:
         self.t_salto = random.uniform(1.0, 3.0)
         self.estado = "idle"
         self.eventos = []
+        self.t_aviso = 0.0
 
     # ------------------------------------------------------------------
     @property
@@ -234,6 +235,16 @@ class Enemigo:
     # ------------------------------------------------------------------
     def update(self, dt, jugador, proyectiles):
         self.eventos = []
+        
+           # Sonido al acercarte (hongo, fantasma, oso)
+        self.t_aviso = max(0.0, self.t_aviso - dt)
+        if self.vivo and self.t_aviso <= 0 and self.tipo in ("hongo", "fantasma", "oso"):
+            dx = jugador.rect.centerx - self.rect.centerx
+            dy = jugador.rect.centery - self.rect.centery
+            if (dx * dx + dy * dy) ** 0.5 < 5 * TILE:      # distancia en tiles
+                self.eventos.append("cerca_" + self.tipo)
+                self.t_aviso = 6.0   
+        
         self.cd = max(0.0, self.cd - dt)
         self.hurt_t = max(0.0, self.hurt_t - dt)
         self.inv = max(0.0, self.inv - dt)

@@ -2,7 +2,7 @@
 <map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="70" height="10" tilewidth="18" tileheight="18" infinite="0" nextlayerid="12" nextobjectid="40">
  <properties>
   <property name="meta" value="libre"/>
-  <property name="musica" value="epic_cinema_trailer.mp3"/>
+  <property name="musica" value="nivel_5_final.wav"/>
   <property name="nombre" value="Templo"/>
   <property name="tema" value="templo"/>
   <property name="persecucion" value="lava"/>
